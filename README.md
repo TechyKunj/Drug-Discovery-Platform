@@ -51,7 +51,6 @@ Clone the repository and navigate into the project directory:
 
 ``` 
 git clone https://github.com
-cd proteinbind
 ```
 
 
