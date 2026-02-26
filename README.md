@@ -50,7 +50,7 @@ Make sure you have the following installed on your machine:
 Clone the repository and navigate into the project directory:
 
 ``` 
-git clone https://github.com/mendsalbert/ProteinBind.git
+git clone https://github.com
 cd proteinbind
 ```
 
